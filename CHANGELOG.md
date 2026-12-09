@@ -4,9 +4,9 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
-## [1.1.0-preview.261101.2] - 2026-11-01
+## [1.1.0] - 2026-12-09
 
-Prerelease: published as a preview before 1.1.0 so consumers can validate the retry and TLS changes. This supersedes `1.1.0-preview.261101.1`, which was packed from a stale Release build and does not contain the changes below.
+First stable release of the method-aware retry and opt-in TLS validation changes previously shipped as `1.1.0-preview.261101.2`.
 
 ### Changed
 
